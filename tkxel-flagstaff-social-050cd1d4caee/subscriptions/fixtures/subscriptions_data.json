@@ -1,0 +1,91 @@
+[
+    {
+      "model": "subscriptions.subscriptionplan",
+      "pk": 1,
+      "fields": {
+        "plan_name": "trial",
+        "stripe_price_id_monthly": null,
+        "stripe_price_id_yearly": null,
+        "monthly_price": "0.00",
+        "annual_price": "0.00",
+        "brands_count": 1,
+        "users_count": 1,
+        "social_accounts_count": 1,
+        "ai_content_credit": 15,
+        "posts_per_month": 30,
+        "drafts_per_post": 25,
+        "compaigns_count": 1,
+        "posts_per_compaign": 1,
+        "trend_updates_per_day": 3,
+        "analytics_duration_months": 1,
+        "tenant": null
+      }
+    },
+    {
+      "model": "subscriptions.subscriptionplan",
+      "pk": 2,
+      "fields": {
+        "plan_name": "starter",
+        "stripe_price_id_monthly": "price_xxx_starter_monthly",
+        "stripe_price_id_yearly": "price_xxx_starter_yearly",
+        "monthly_price": "19.99",
+        "annual_price": "215.00",
+        "brands_count": 1,
+        "users_count": 1,
+        "social_accounts_count": 1,
+        "ai_content_credit": 120,
+        "posts_per_month": 30,
+        "drafts_per_post": 100,
+        "compaigns_count": 2,
+        "posts_per_compaign": 2,
+        "trend_updates_per_day": 2,
+        "analytics_duration_months": 6,
+        "tenant": null
+      }
+    },
+    {
+      "model": "subscriptions.subscriptionplan",
+      "pk": 3,
+      "fields": {
+        "plan_name": "growth",
+        "stripe_price_id_monthly": "price_xxx_growth_monthly",
+        "stripe_price_id_yearly": "price_xxx_growth_yearly",
+        "monthly_price": "59.99",
+        "annual_price": "648.00",
+        "brands_count": 1,
+        "users_count": 3,
+        "social_accounts_count": 2,
+        "ai_content_credit": 400,
+        "posts_per_month": 160,
+        "drafts_per_post": 500,
+        "compaigns_count": 4,
+        "posts_per_compaign": 4,
+        "trend_updates_per_day": 3,
+        "analytics_duration_months": 12,
+        "tenant": null
+      }
+    },
+    {
+      "model": "subscriptions.subscriptionplan",
+      "pk": 4,
+      "fields": {
+        "plan_name": "pro",
+        "stripe_price_id_monthly": "price_xxx_pro_monthly",
+        "stripe_price_id_yearly": "price_xxx_pro_yearly",
+        "monthly_price": "199.99",
+        "annual_price": "2160.00",
+        "brands_count": 5,
+        "users_count": 10,
+        "social_accounts_count": 2,
+        "ai_content_credit": 2000,
+        "posts_per_month": 800,
+        "drafts_per_post": 2000,
+        "compaigns_count": 20,
+        "posts_per_compaign": 20,
+        "trend_updates_per_day": 5,
+        "analytics_duration_months": 24,
+        "tenant": null
+      }
+    }
+  ]
+  
