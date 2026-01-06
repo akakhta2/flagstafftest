@@ -1,0 +1,152 @@
+@import url('https://fonts.cdnfonts.com/css/sf-pro-display');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+	font-family: 'SF Pro Display', sans-serif !important;
+	color: #09090b;
+	box-sizing: border-box;
+	padding: 0;
+	margin: 0;
+}
+
+// react day picker styles override
+.rdp-months {
+	max-width: 100% !important;
+	@apply w-full;
+	.rdp-month {
+		@apply w-full;
+		.rdp-month_caption {
+			display: none !important;
+		}
+		.rdp-month_grid {
+			@apply w-full;
+		}
+	}
+}
+
+.truncate-text {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* Hide scrollbar but allow scroll */
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+.scrollbar-hide {
+  -ms-overflow-style: none;  /* IE and Edge */
+  scrollbar-width: none;     /* Firefox */
+}
+
+// scheduler styles start
+
+.fc-event {
+  border: none !important;
+  background: transparent !important;
+  padding: 0 !important;
+}
+
+.fc-event-custom {
+  width: 100%;
+  padding: 6px 10px;
+  border-radius: 10px;
+  background: #ffffff;
+  border-left: 5px solid transparent;
+  font-size: 12px;
+  font-weight: 500;
+  gap: 8px;
+}
+
+.fc-post {
+  background-color: #DAEFFF !important;
+  color: #083583 !important;
+}
+
+.fc-campaign {
+  background-color: #E9EAFF !important;
+  color: #2F0591 !important;
+}
+
+.fc-event-title {
+  color: #1e293b;
+  margin-right: 10px;
+}
+
+.fc-daygrid-day-top {
+  justify-content: center !important;
+}
+
+.fc-daygrid-day-number {
+  margin: 0 !important;
+  text-align: center !important;
+  width: 100% !important;
+  font-weight: 600;
+  font-size: 14px !important;
+  color: #1e293b !important;
+}
+
+.fc .fc-daygrid-day.fc-day-today {
+    background: transparent !important;
+}
+
+.fc .fc-daygrid-day.fc-day-today {
+  .fc-daygrid-day-top {
+    background: #EEEFFB !important;
+    border-bottom: 3px solid #2563eb !important;
+  }
+}
+
+.fc-timegrid col-header {
+    background: transparent !important;
+}
+
+.fc .fc-col-header-cell {
+    background: #ffffff !important;
+    border: none !important;
+    padding: 12px 0 !important;
+    font-weight: 600;
+    font-size: 14px;
+    text-align: center;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.08);
+}
+
+.fc .fc-timegrid-col.fc-day-today {
+    background: transparent !important;
+}
+
+.fc .fc-col-header-cell.fc-day-today {
+    border-bottom: 3px solid #3b82f6 !important;
+    background: #EEEFFB !important;
+}
+
+.fc-theme-standard .fc-scrollgrid {
+    border: none !important;
+}
+
+/* Simple dayGridDay vertical list */
+.fc-dayGridDay-view {
+  
+  .fc-daygrid-day-events {
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 15px !important;
+    margin: 20px 0 !important;
+    padding: 0 10px !important;
+  }
+  
+  .fc-daygrid-event-harness {
+    position: static !important;
+    width: 100% !important;
+  }
+  
+  .fc-daygrid-event {
+    width: 100% !important;
+    margin: 0 !important;
+  }
+}
+
+
+// scheduler styles end

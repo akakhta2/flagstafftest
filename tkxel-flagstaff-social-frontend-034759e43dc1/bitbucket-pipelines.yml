@@ -1,0 +1,52 @@
+image: node:18-bullseye
+
+options:
+  docker: true
+definitions:
+  services:
+    docker:
+      memory: 3048
+  caches:
+    sonar: ~/.sonar
+    node: ~/.pnpm-store
+
+clone:
+  depth: full
+
+pipelines:
+  branches:
+    dev:
+      - step:
+          name: SonarQube Analysis
+          size: 4x
+          caches:
+            - sonar
+          script:
+            - export SONAR_SCANNER_OPTS="-Xmx1024m"
+            - pipe: sonarsource/sonarqube-scan:3.0.2
+              variables:
+                SONAR_HOST_URL: ${SONAR_HOST_URL}
+                SONAR_TOKEN: ${SONAR_TOKEN}
+
+      - step:
+          name: Build and Deploy to S3 (Stage)
+          image: node:20-bullseye
+          deployment: dev
+          caches:
+            - node
+          script:
+            - npm install -g pnpm
+            - pnpm install --frozen-lockfile
+
+            - pnpm run build
+
+            - apt-get update && apt-get install -y awscli
+
+            - echo "Deploying to S3..."
+            - aws s3 sync dist/ s3://$S3_BUCKET_NAME/ --delete
+
+            - echo "Invalidating CloudFront..."
+            - aws cloudfront create-invalidation --distribution-id $CLOUDFRONT_DISTRIBUTION_ID --paths "/*"
+
+          artifacts:
+            - dist/**

@@ -1,0 +1,146 @@
+/* =========================================================
+   TAILWIND DIRECTIVES (MUST BE GLOBAL)
+========================================================= */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* =========================================================
+   STATIC SITE THEME VARIABLES (SCOPED)
+========================================================= */
+.static-site {
+  --button-outline: rgba(0,0,0, .10);
+  --badge-outline: rgba(0,0,0, .05);
+  --opaque-button-border-intensity: -8;
+  --elevate-1: rgba(0,0,0, .03);
+  --elevate-2: rgba(0,0,0, .08);
+
+  --background: 0 0% 100%;
+  --foreground: 264 8% 12%;
+  --border: 264 6% 92%;
+
+  --card: 264 4% 98%;
+  --card-foreground: 264 8% 12%;
+  --card-border: 264 5% 94%;
+
+  --popover: 264 6% 94%;
+  --popover-foreground: 264 8% 12%;
+  --popover-border: 264 6% 90%;
+
+  --primary: 264 84% 48%;
+  --primary-foreground: 264 20% 98%;
+  --secondary: 264 8% 90%;
+  --secondary-foreground: 264 10% 18%;
+
+  --muted: 264 10% 92%;
+  --muted-foreground: 264 8% 38%;
+  --accent: 264 12% 94%;
+  --accent-foreground: 264 10% 18%;
+
+  --destructive: 0 84% 48%;
+  --destructive-foreground: 0 20% 98%;
+
+  --input: 264 10% 72%;
+  --ring: 264 84% 56%;
+
+  --chart-1: 264 84% 48%;
+  --chart-2: 280 76% 52%;
+  --chart-3: 248 88% 56%;
+  --chart-4: 220 80% 52%;
+  --chart-5: 300 72% 48%;
+
+  --font-sans: Inter, sans-serif;
+  --radius: .5rem;
+}
+
+/* =========================================================
+   DARK MODE (STATIC SITE ONLY)
+========================================================= */
+.static-site.dark {
+  --button-outline: rgba(255,255,255, .10);
+  --badge-outline: rgba(255,255,255, .05);
+  --opaque-button-border-intensity: 9;
+  --elevate-1: rgba(255,255,255, .04);
+  --elevate-2: rgba(255,255,255, .09);
+
+  --background: 264 6% 8%;
+  --foreground: 264 4% 96%;
+  --border: 264 5% 18%;
+
+  --card: 264 6% 10%;
+  --card-foreground: 264 4% 96%;
+  --card-border: 264 6% 13%;
+
+  --popover: 264 6% 14%;
+  --popover-foreground: 264 4% 94%;
+  --popover-border: 264 6% 18%;
+
+  --primary: 264 84% 48%;
+  --primary-foreground: 264 20% 98%;
+  --secondary: 264 8% 20%;
+  --secondary-foreground: 264 8% 90%;
+
+  --muted: 264 10% 18%;
+  --muted-foreground: 264 8% 68%;
+  --accent: 264 12% 16%;
+  --accent-foreground: 264 8% 88%;
+
+  --destructive: 0 84% 42%;
+  --destructive-foreground: 0 20% 98%;
+
+  --input: 264 10% 32%;
+  --ring: 264 84% 56%;
+}
+
+/* =========================================================
+   BASE STYLES (SCOPED)
+========================================================= */
+.static-site {
+  font-family: var(--font-sans);
+  background-color: hsl(var(--background));
+  color: hsl(var(--foreground));
+}
+
+/* Ensure Tailwind utilities read variables correctly */
+.static-site * {
+  border-color: hsl(var(--border));
+}
+
+/* =========================================================
+   ELEVATION UTILITIES (SCOPED)
+========================================================= */
+.static-site .hover-elevate,
+.static-site .active-elevate {
+  position: relative;
+  z-index: 0;
+}
+
+.static-site .hover-elevate::after,
+.static-site .active-elevate::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  pointer-events: none;
+}
+
+.static-site .hover-elevate:hover::after {
+  background-color: var(--elevate-1);
+}
+
+.static-site .active-elevate:active::after {
+  background-color: var(--elevate-2);
+}
+
+/* =========================================================
+   MISC UTILITIES
+========================================================= */
+.static-site input[type="search"]::-webkit-search-cancel-button {
+  display: none;
+}
+
+.static-site [contenteditable][data-placeholder]:empty::before {
+  content: attr(data-placeholder);
+  color: hsl(var(--muted-foreground));
+  pointer-events: none;
+}
