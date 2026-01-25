@@ -49,3 +49,19 @@ Thumbs.db
 *.wmv
 
 .env
+
+# Django / local artifacts
+logs/
+staticfiles/
+media/
+
+# Python tooling
+.venv/
+venv/
+.envrc
+.pytest_cache/
+.coverage
+htmlcov/
+
+# OS
+.DS_Store

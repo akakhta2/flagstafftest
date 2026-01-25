@@ -9,5 +9,8 @@ __pycache__/
 .env
 .env.*
 
+# Keep env templates
+!**/.env.example
+
 # OS
 .DS_Store
