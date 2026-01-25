@@ -1,0 +1,43 @@
+[[source]]
+url = "https://pypi.org/simple"
+verify_ssl = true
+name = "pypi"
+
+[packages]
+django = "*"
+django-decouple = "*"
+psycopg2-binary = "*"
+dj-database-url = "*"
+django-extensions = "*"
+djangorestframework = "*"
+dj-rest-auth = "*"
+djangorestframework-simplejwt = "*"
+django-allauth = "*"
+requests = "*"
+cryptography = "*"
+stripe = "*"
+django-cors-headers = "*"
+django-polymorphic = "*"
+django-jazzmin = "*"
+django-grappelli = "*"
+requests-oauthlib = "*"
+certifi = "*"
+nltk = "==3.9.1"
+langchain = ">=0.0.340"
+langchain-community = ">=0.0.4"
+langchain-openai = ">=0.0.2"
+pandas = "==2.1.4"
+numpy = "<2.0.0"
+openai = ">=1.40.0"
+tiktoken = "==0.5.2"
+python-dotenv = "*"
+boto3 = "*"
+django-storages = "*"
+celery = "*"
+redis = "*"
+
+[dev-packages]
+
+[requires]
+python_version = "3.10"
+python_full_version = "3.10.16"

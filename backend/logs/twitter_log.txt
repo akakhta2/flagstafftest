@@ -1,0 +1,211 @@
+[2025-11-18 09:50:14] Fetching tweets for user_id 1588572463486713860 (User 2)
+[2025-11-18 09:50:15] Saved/Updated tweet 1985915488288018736 for user 2
+[2025-11-18 09:50:15] Saved/Updated tweet 1960791002639184255 for user 2
+[2025-11-18 09:55:07] Fetching tweets for user_id 1588572463486713860 (User 2)
+[2025-11-18 09:55:10] Saved/Updated tweet 1985915488288018736 for user 2
+[2025-11-18 09:55:10] Saved/Updated tweet 1960791002639184255 for user 2
+[2025-11-18 09:55:57] Fetching tweets for user_id 1588572463486713860 (User 2)
+[2025-11-18 09:55:59] Error fetching tweets for user 2: log() takes 1 positional argument but 2 were given
+[2025-11-18 09:56:21] Fetching tweets for user_id 1588572463486713860 (User 2)
+[2025-11-18 09:56:22] Data [{'created_at': '2025-11-05T03:42:03.000Z', 'id': '1985915488288018736', 'text': 'کیسا ہے یہ عجب سا سماں\nاجازت نہیں ورنہ دل تو چاہتا ہے ملنا\nگزر ہی جائے گا قاسم یہ بھاری لمحہ\nکبھی تو ہوگا تُو مجھ کو رونماں\nآئے گا، آ ہی جائے گا وہ بھی جہاں', 'public_metrics': {'retweet_count': 0, 'reply_count': 0, 'like_count': 1, 'quote_count': 0, 'bookmark_count': 0, 'impression_count': 12}, 'edit_history_tweet_ids': ['1985915488288018736']}, {'created_at': '2025-08-27T19:46:19.000Z', 'id': '1960791002639184255', 'text': '"سنو! کھو دو گے بہتر بھی، بہترین کی تلاش میں', 'public_metrics': {'retweet_count': 0, 'reply_count': 0, 'like_count': 1, 'quote_count': 0, 'bookmark_count': 0, 'impression_count': 11}, 'edit_history_tweet_ids': ['1960791002639184255']}, {'created_at': '2025-08-19T22:06:15.000Z', 'id': '1957927116802007548', 'text': 'کٹھن ہے رہنا تیری یادوں کے جہاں 💭💔\nقلم تو لکھتی ہے دردوں کی داستان ✍️😢\nپر ہے —— قاسم، زباں بے زباں 🤐', 'public_metrics': {'retweet_count': 0, 'reply_count': 0, 'like_count': 0, 'quote_count': 0, 'bookmark_count': 0, 'impression_count': 12}, 'edit_history_tweet_ids': ['1957927116802007548']}, {'created_at': '2025-08-18T21:20:31.000Z', 'id': '1957553217954541969', 'text': 'کٹھن ہے رہنا تیری یادوں کے جہاں 💭💔\nقلم تو لکھتی ہے دردوں کی داستان ✍️😢\nپر ہے زباں بے زباں 🤐', 'public_metrics': {'retweet_count': 0, 'reply_count': 0, 'like_count': 0, 'quote_count': 0, 'bookmark_count': 0, 'impression_count': 13}, 'edit_history_tweet_ids': ['1957553217954541969']}, {'created_at': '2025-08-18T20:57:05.000Z', 'id': '1957547320721264843', 'text': 'جتنے اچھے بنو گے 🙂\nاتنے ہی ٹکڑوں میں بکھیر دیے جاؤ گے 😢💔', 'public_metrics': {'retweet_count': 0, 'reply_count': 0, 'like_count': 0, 'quote_count': 0, 'bookmark_count': 0, 'impression_count': 9}, 'edit_history_tweet_ids': ['1957547320721264843']}, {'created_at': '2025-07-28T19:37:03.000Z', 'id': '1949917037024989628', 'text': 'دل میں ہے درد 💔  آنکھوں میں آنسو 😢\nبھول چکا چہرہ تیرا، پھر بھی ہو کہیں باقی تم… 🌫️🖤\nکیسے بتاؤں، کیسے سمجھاؤں تجھ کو…\nالفاظ ہیں مجھ میں کم، مگر ہے درد زیادہ 💭💔😔', 'public_metrics': {'retweet_count': 0, 'reply_count': 0, 'like_count': 0, 'quote_count': 0, 'bookmark_count': 0, 'impression_count': 8}, 'edit_history_tweet_ids': ['1949917037024989628']}]
+[2025-11-18 09:56:22] Saved/Updated tweet 1985915488288018736 for user 2
+[2025-11-18 09:56:22] Saved/Updated tweet 1960791002639184255 for user 2
+[2025-11-18 09:57:00] Fetching tweets for user_id 1588572463486713860 (User 2)
+[2025-11-18 09:57:01] Data [{'id': '1985915488288018736', 'text': 'کیسا ہے یہ عجب سا سماں\nاجازت نہیں ورنہ دل تو چاہتا ہے ملنا\nگزر ہی جائے گا قاسم یہ بھاری لمحہ\nکبھی تو ہوگا تُو مجھ کو رونماں\nآئے گا، آ ہی جائے گا وہ بھی جہاں', 'edit_history_tweet_ids': ['1985915488288018736'], 'public_metrics': {'retweet_count': 0, 'reply_count': 0, 'like_count': 1, 'quote_count': 0, 'bookmark_count': 0, 'impression_count': 12}, 'created_at': '2025-11-05T03:42:03.000Z'}, {'id': '1960791002639184255', 'text': '"سنو! کھو دو گے بہتر بھی، بہترین کی تلاش میں', 'edit_history_tweet_ids': ['1960791002639184255'], 'public_metrics': {'retweet_count': 0, 'reply_count': 0, 'like_count': 1, 'quote_count': 0, 'bookmark_count': 0, 'impression_count': 11}, 'created_at': '2025-08-27T19:46:19.000Z'}, {'id': '1957927116802007548', 'text': 'کٹھن ہے رہنا تیری یادوں کے جہاں 💭💔\nقلم تو لکھتی ہے دردوں کی داستان ✍️😢\nپر ہے —— قاسم، زباں بے زباں 🤐', 'edit_history_tweet_ids': ['1957927116802007548'], 'public_metrics': {'retweet_count': 0, 'reply_count': 0, 'like_count': 0, 'quote_count': 0, 'bookmark_count': 0, 'impression_count': 12}, 'created_at': '2025-08-19T22:06:15.000Z'}, {'id': '1957553217954541969', 'text': 'کٹھن ہے رہنا تیری یادوں کے جہاں 💭💔\nقلم تو لکھتی ہے دردوں کی داستان ✍️😢\nپر ہے زباں بے زباں 🤐', 'edit_history_tweet_ids': ['1957553217954541969'], 'public_metrics': {'retweet_count': 0, 'reply_count': 0, 'like_count': 0, 'quote_count': 0, 'bookmark_count': 0, 'impression_count': 13}, 'created_at': '2025-08-18T21:20:31.000Z'}, {'id': '1957547320721264843', 'text': 'جتنے اچھے بنو گے 🙂\nاتنے ہی ٹکڑوں میں بکھیر دیے جاؤ گے 😢💔', 'edit_history_tweet_ids': ['1957547320721264843'], 'public_metrics': {'retweet_count': 0, 'reply_count': 0, 'like_count': 0, 'quote_count': 0, 'bookmark_count': 0, 'impression_count': 9}, 'created_at': '2025-08-18T20:57:05.000Z'}, {'id': '1949917037024989628', 'text': 'دل میں ہے درد 💔  آنکھوں میں آنسو 😢\nبھول چکا چہرہ تیرا، پھر بھی ہو کہیں باقی تم… 🌫️🖤\nکیسے بتاؤں، کیسے سمجھاؤں تجھ کو…\nالفاظ ہیں مجھ میں کم، مگر ہے درد زیادہ 💭💔😔', 'edit_history_tweet_ids': ['1949917037024989628'], 'public_metrics': {'retweet_count': 0, 'reply_count': 0, 'like_count': 0, 'quote_count': 0, 'bookmark_count': 0, 'impression_count': 8}, 'created_at': '2025-07-28T19:37:03.000Z'}]
+[2025-11-18 09:57:01] Saved/Updated tweet 1985915488288018736 for user 2
+[2025-11-18 09:57:01] Saved/Updated tweet 1960791002639184255 for user 2
+[2025-11-18 09:57:14] Fetching tweets for user_id 1588572463486713860 (User 2)
+[2025-11-18 09:57:15] Data [{'id': '1985915488288018736', 'created_at': '2025-11-05T03:42:03.000Z', 'text': 'کیسا ہے یہ عجب سا سماں\nاجازت نہیں ورنہ دل تو چاہتا ہے ملنا\nگزر ہی جائے گا قاسم یہ بھاری لمحہ\nکبھی تو ہوگا تُو مجھ کو رونماں\nآئے گا، آ ہی جائے گا وہ بھی جہاں', 'public_metrics': {'retweet_count': 0, 'reply_count': 0, 'like_count': 1, 'quote_count': 0, 'bookmark_count': 0, 'impression_count': 12}, 'edit_history_tweet_ids': ['1985915488288018736']}, {'id': '1960791002639184255', 'created_at': '2025-08-27T19:46:19.000Z', 'text': '"سنو! کھو دو گے بہتر بھی، بہترین کی تلاش میں', 'public_metrics': {'retweet_count': 0, 'reply_count': 0, 'like_count': 1, 'quote_count': 0, 'bookmark_count': 0, 'impression_count': 11}, 'edit_history_tweet_ids': ['1960791002639184255']}, {'id': '1957927116802007548', 'created_at': '2025-08-19T22:06:15.000Z', 'text': 'کٹھن ہے رہنا تیری یادوں کے جہاں 💭💔\nقلم تو لکھتی ہے دردوں کی داستان ✍️😢\nپر ہے —— قاسم، زباں بے زباں 🤐', 'public_metrics': {'retweet_count': 0, 'reply_count': 0, 'like_count': 0, 'quote_count': 0, 'bookmark_count': 0, 'impression_count': 12}, 'edit_history_tweet_ids': ['1957927116802007548']}, {'id': '1957553217954541969', 'created_at': '2025-08-18T21:20:31.000Z', 'text': 'کٹھن ہے رہنا تیری یادوں کے جہاں 💭💔\nقلم تو لکھتی ہے دردوں کی داستان ✍️😢\nپر ہے زباں بے زباں 🤐', 'public_metrics': {'retweet_count': 0, 'reply_count': 0, 'like_count': 0, 'quote_count': 0, 'bookmark_count': 0, 'impression_count': 13}, 'edit_history_tweet_ids': ['1957553217954541969']}, {'id': '1957547320721264843', 'created_at': '2025-08-18T20:57:05.000Z', 'text': 'جتنے اچھے بنو گے 🙂\nاتنے ہی ٹکڑوں میں بکھیر دیے جاؤ گے 😢💔', 'public_metrics': {'retweet_count': 0, 'reply_count': 0, 'like_count': 0, 'quote_count': 0, 'bookmark_count': 0, 'impression_count': 9}, 'edit_history_tweet_ids': ['1957547320721264843']}, {'id': '1949917037024989628', 'created_at': '2025-07-28T19:37:03.000Z', 'text': 'دل میں ہے درد 💔  آنکھوں میں آنسو 😢\nبھول چکا چہرہ تیرا، پھر بھی ہو کہیں باقی تم… 🌫️🖤\nکیسے بتاؤں، کیسے سمجھاؤں تجھ کو…\nالفاظ ہیں مجھ میں کم، مگر ہے درد زیادہ 💭💔😔', 'public_metrics': {'retweet_count': 0, 'reply_count': 0, 'like_count': 0, 'quote_count': 0, 'bookmark_count': 0, 'impression_count': 8}, 'edit_history_tweet_ids': ['1949917037024989628']}]
+[2025-11-18 09:57:15] Saved/Updated tweet 1985915488288018736 for user 2
+[2025-11-18 09:57:15] Saved/Updated tweet 1960791002639184255 for user 2
+[2025-11-18 09:57:36] Fetching tweets for user_id 1588572463486713860 (User 2)
+[2025-11-18 09:57:38] Data [{'edit_history_tweet_ids': ['1985915488288018736'], 'text': 'کیسا ہے یہ عجب سا سماں\nاجازت نہیں ورنہ دل تو چاہتا ہے ملنا\nگزر ہی جائے گا قاسم یہ بھاری لمحہ\nکبھی تو ہوگا تُو مجھ کو رونماں\nآئے گا، آ ہی جائے گا وہ بھی جہاں', 'id': '1985915488288018736', 'created_at': '2025-11-05T03:42:03.000Z', 'public_metrics': {'retweet_count': 0, 'reply_count': 0, 'like_count': 1, 'quote_count': 0, 'bookmark_count': 0, 'impression_count': 12}}, {'edit_history_tweet_ids': ['1960791002639184255'], 'text': '"سنو! کھو دو گے بہتر بھی، بہترین کی تلاش میں', 'id': '1960791002639184255', 'created_at': '2025-08-27T19:46:19.000Z', 'public_metrics': {'retweet_count': 0, 'reply_count': 0, 'like_count': 1, 'quote_count': 0, 'bookmark_count': 0, 'impression_count': 11}}, {'edit_history_tweet_ids': ['1957927116802007548'], 'text': 'کٹھن ہے رہنا تیری یادوں کے جہاں 💭💔\nقلم تو لکھتی ہے دردوں کی داستان ✍️😢\nپر ہے —— قاسم، زباں بے زباں 🤐', 'id': '1957927116802007548', 'created_at': '2025-08-19T22:06:15.000Z', 'public_metrics': {'retweet_count': 0, 'reply_count': 0, 'like_count': 0, 'quote_count': 0, 'bookmark_count': 0, 'impression_count': 12}}, {'edit_history_tweet_ids': ['1957553217954541969'], 'text': 'کٹھن ہے رہنا تیری یادوں کے جہاں 💭💔\nقلم تو لکھتی ہے دردوں کی داستان ✍️😢\nپر ہے زباں بے زباں 🤐', 'id': '1957553217954541969', 'created_at': '2025-08-18T21:20:31.000Z', 'public_metrics': {'retweet_count': 0, 'reply_count': 0, 'like_count': 0, 'quote_count': 0, 'bookmark_count': 0, 'impression_count': 13}}, {'edit_history_tweet_ids': ['1957547320721264843'], 'text': 'جتنے اچھے بنو گے 🙂\nاتنے ہی ٹکڑوں میں بکھیر دیے جاؤ گے 😢💔', 'id': '1957547320721264843', 'created_at': '2025-08-18T20:57:05.000Z', 'public_metrics': {'retweet_count': 0, 'reply_count': 0, 'like_count': 0, 'quote_count': 0, 'bookmark_count': 0, 'impression_count': 9}}, {'edit_history_tweet_ids': ['1949917037024989628'], 'text': 'دل میں ہے درد 💔  آنکھوں میں آنسو 😢\nبھول چکا چہرہ تیرا، پھر بھی ہو کہیں باقی تم… 🌫️🖤\nکیسے بتاؤں، کیسے سمجھاؤں تجھ کو…\nالفاظ ہیں مجھ میں کم، مگر ہے درد زیادہ 💭💔😔', 'id': '1949917037024989628', 'created_at': '2025-07-28T19:37:03.000Z', 'public_metrics': {'retweet_count': 0, 'reply_count': 0, 'like_count': 0, 'quote_count': 0, 'bookmark_count': 0, 'impression_count': 8}}]
+[2025-11-18 09:57:38] Saved/Updated tweet 1985915488288018736 for user 2
+[2025-11-18 09:57:38] Saved/Updated tweet 1960791002639184255 for user 2
+[2025-11-18 09:57:41] Fetching tweets for user_id 1588572463486713860 (User 2)
+[2025-11-18 09:57:42] Error fetching tweets for user 2: 429 Client Error: Too Many Requests for url: https://api.x.com/2/users/1588572463486713860/tweets?max_results=6&tweet.fields=created_at%2Cpublic_metrics%2Ctext
+[2025-11-18 09:57:49] Fetching tweets for user_id 1588572463486713860 (User 2)
+[2025-11-18 09:57:50] Error fetching tweets for user 2: 429 Client Error: Too Many Requests for url: https://api.x.com/2/users/1588572463486713860/tweets?max_results=6&tweet.fields=created_at%2Cpublic_metrics%2Ctext
+[2025-11-18 09:58:01] Fetching tweets for user_id 1588572463486713860 (User 2)
+[2025-11-18 09:58:03] Error fetching tweets for user 2: 429 Client Error: Too Many Requests for url: https://api.x.com/2/users/1588572463486713860/tweets?max_results=6&tweet.fields=created_at%2Cpublic_metrics%2Ctext
+[2025-11-18 10:19:00] Fetching tweets for user_id 1588572463486713860 (User 2) (BEARER_TOKEN VHdJMkx3QmRKNVVGSjJXT0JoWnd1Z01lSVhTTUdDWVRFMS1GMHhSSTNzNkVwOjE3NjM0NTkyMDYzMTQ6MToxOmF0OjE)
+[2025-11-18 10:19:01] Error fetching tweets for user 2: 401 Client Error: Unauthorized for url: https://api.x.com/2/users/1588572463486713860/tweets?max_results=6&tweet.fields=created_at%2Cpublic_metrics%2Ctext
+[2025-11-18 10:19:58] Fetching tweets for user_id 1588572463486713860 (User 2)
+[2025-11-18 10:19:59] Data [{'public_metrics': {'retweet_count': 0, 'reply_count': 0, 'like_count': 1, 'quote_count': 0, 'bookmark_count': 0, 'impression_count': 12}, 'text': 'کیسا ہے یہ عجب سا سماں\nاجازت نہیں ورنہ دل تو چاہتا ہے ملنا\nگزر ہی جائے گا قاسم یہ بھاری لمحہ\nکبھی تو ہوگا تُو مجھ کو رونماں\nآئے گا، آ ہی جائے گا وہ بھی جہاں', 'edit_history_tweet_ids': ['1985915488288018736'], 'created_at': '2025-11-05T03:42:03.000Z', 'id': '1985915488288018736'}, {'public_metrics': {'retweet_count': 0, 'reply_count': 0, 'like_count': 1, 'quote_count': 0, 'bookmark_count': 0, 'impression_count': 11}, 'text': '"سنو! کھو دو گے بہتر بھی، بہترین کی تلاش میں', 'edit_history_tweet_ids': ['1960791002639184255'], 'created_at': '2025-08-27T19:46:19.000Z', 'id': '1960791002639184255'}, {'public_metrics': {'retweet_count': 0, 'reply_count': 0, 'like_count': 0, 'quote_count': 0, 'bookmark_count': 0, 'impression_count': 12}, 'text': 'کٹھن ہے رہنا تیری یادوں کے جہاں 💭💔\nقلم تو لکھتی ہے دردوں کی داستان ✍️😢\nپر ہے —— قاسم، زباں بے زباں 🤐', 'edit_history_tweet_ids': ['1957927116802007548'], 'created_at': '2025-08-19T22:06:15.000Z', 'id': '1957927116802007548'}, {'public_metrics': {'retweet_count': 0, 'reply_count': 0, 'like_count': 0, 'quote_count': 0, 'bookmark_count': 0, 'impression_count': 13}, 'text': 'کٹھن ہے رہنا تیری یادوں کے جہاں 💭💔\nقلم تو لکھتی ہے دردوں کی داستان ✍️😢\nپر ہے زباں بے زباں 🤐', 'edit_history_tweet_ids': ['1957553217954541969'], 'created_at': '2025-08-18T21:20:31.000Z', 'id': '1957553217954541969'}, {'public_metrics': {'retweet_count': 0, 'reply_count': 0, 'like_count': 0, 'quote_count': 0, 'bookmark_count': 0, 'impression_count': 9}, 'text': 'جتنے اچھے بنو گے 🙂\nاتنے ہی ٹکڑوں میں بکھیر دیے جاؤ گے 😢💔', 'edit_history_tweet_ids': ['1957547320721264843'], 'created_at': '2025-08-18T20:57:05.000Z', 'id': '1957547320721264843'}, {'public_metrics': {'retweet_count': 0, 'reply_count': 0, 'like_count': 0, 'quote_count': 0, 'bookmark_count': 0, 'impression_count': 8}, 'text': 'دل میں ہے درد 💔  آنکھوں میں آنسو 😢\nبھول چکا چہرہ تیرا، پھر بھی ہو کہیں باقی تم… 🌫️🖤\nکیسے بتاؤں، کیسے سمجھاؤں تجھ کو…\nالفاظ ہیں مجھ میں کم، مگر ہے درد زیادہ 💭💔😔', 'edit_history_tweet_ids': ['1949917037024989628'], 'created_at': '2025-07-28T19:37:03.000Z', 'id': '1949917037024989628'}]
+[2025-11-18 10:19:59] Saved/Updated tweet 1985915488288018736 for user 2
+[2025-11-18 10:19:59] Saved/Updated tweet 1960791002639184255 for user 2
+[2025-11-18 10:25:10] Fetching tweets for user_id 1588572463486713860 (User 2)
+[2025-11-18 10:25:12] Data [{'id': '1985915488288018736', 'edit_history_tweet_ids': ['1985915488288018736'], 'public_metrics': {'retweet_count': 0, 'reply_count': 0, 'like_count': 1, 'quote_count': 0, 'bookmark_count': 0, 'impression_count': 12}, 'created_at': '2025-11-05T03:42:03.000Z', 'text': 'کیسا ہے یہ عجب سا سماں\nاجازت نہیں ورنہ دل تو چاہتا ہے ملنا\nگزر ہی جائے گا قاسم یہ بھاری لمحہ\nکبھی تو ہوگا تُو مجھ کو رونماں\nآئے گا، آ ہی جائے گا وہ بھی جہاں'}, {'id': '1960791002639184255', 'edit_history_tweet_ids': ['1960791002639184255'], 'public_metrics': {'retweet_count': 0, 'reply_count': 0, 'like_count': 1, 'quote_count': 0, 'bookmark_count': 0, 'impression_count': 11}, 'created_at': '2025-08-27T19:46:19.000Z', 'text': '"سنو! کھو دو گے بہتر بھی، بہترین کی تلاش میں'}, {'id': '1957927116802007548', 'edit_history_tweet_ids': ['1957927116802007548'], 'public_metrics': {'retweet_count': 0, 'reply_count': 0, 'like_count': 0, 'quote_count': 0, 'bookmark_count': 0, 'impression_count': 12}, 'created_at': '2025-08-19T22:06:15.000Z', 'text': 'کٹھن ہے رہنا تیری یادوں کے جہاں 💭💔\nقلم تو لکھتی ہے دردوں کی داستان ✍️😢\nپر ہے —— قاسم، زباں بے زباں 🤐'}, {'id': '1957553217954541969', 'edit_history_tweet_ids': ['1957553217954541969'], 'public_metrics': {'retweet_count': 0, 'reply_count': 0, 'like_count': 0, 'quote_count': 0, 'bookmark_count': 0, 'impression_count': 13}, 'created_at': '2025-08-18T21:20:31.000Z', 'text': 'کٹھن ہے رہنا تیری یادوں کے جہاں 💭💔\nقلم تو لکھتی ہے دردوں کی داستان ✍️😢\nپر ہے زباں بے زباں 🤐'}, {'id': '1957547320721264843', 'edit_history_tweet_ids': ['1957547320721264843'], 'public_metrics': {'retweet_count': 0, 'reply_count': 0, 'like_count': 0, 'quote_count': 0, 'bookmark_count': 0, 'impression_count': 9}, 'created_at': '2025-08-18T20:57:05.000Z', 'text': 'جتنے اچھے بنو گے 🙂\nاتنے ہی ٹکڑوں میں بکھیر دیے جاؤ گے 😢💔'}, {'id': '1949917037024989628', 'edit_history_tweet_ids': ['1949917037024989628'], 'public_metrics': {'retweet_count': 0, 'reply_count': 0, 'like_count': 0, 'quote_count': 0, 'bookmark_count': 0, 'impression_count': 8}, 'created_at': '2025-07-28T19:37:03.000Z', 'text': 'دل میں ہے درد 💔  آنکھوں میں آنسو 😢\nبھول چکا چہرہ تیرا، پھر بھی ہو کہیں باقی تم… 🌫️🖤\nکیسے بتاؤں، کیسے سمجھاؤں تجھ کو…\nالفاظ ہیں مجھ میں کم، مگر ہے درد زیادہ 💭💔😔'}]
+[2025-11-18 10:25:12] Saved/Updated tweet 1985915488288018736 for user 2
+[2025-11-18 10:25:12] Saved/Updated tweet 1960791002639184255 for user 2
+[2025-11-18 13:25:18] Fetching tweets for user_id 1588572463486713860 (User 2)
+[2025-11-18 13:25:20] Error fetching tweets for user 2: 500 Server Error: Internal Server Error for url: https://api.x.com/2/users/1588572463486713860/tweets?max_results=6&tweet.fields=created_at%2Cpublic_metrics%2Ctext
+[2025-11-18 13:25:46] Fetching tweets for user_id 1588572463486713860 (User 2)
+[2025-11-18 13:25:47] Error fetching tweets for user 2: 500 Server Error: Internal Server Error for url: https://api.x.com/2/users/1588572463486713860/tweets?max_results=6&tweet.fields=created_at%2Cpublic_metrics%2Ctext
+[2025-11-18 13:26:50] Fetching tweets for user_id 1588572463486713860 (User 2)
+[2025-11-18 13:26:51] Error fetching tweets for user 2: 500 Server Error: Internal Server Error for url: https://api.x.com/2/users/1588572463486713860/tweets?max_results=6&tweet.fields=created_at%2Cpublic_metrics%2Ctext
+[2025-11-18 13:27:15] Fetching tweets for user_id 1588572463486713860 (User 2)
+[2025-11-18 13:27:16] Error fetching tweets for user 2: 500 Server Error: Internal Server Error for url: https://api.x.com/2/users/1588572463486713860/tweets?max_results=6&tweet.fields=created_at%2Cpublic_metrics%2Ctext
+[2025-11-18 13:27:47] Fetching tweets for user_id 1588572463486713860 (User 2)
+[2025-11-18 13:27:48] Error fetching tweets for user 2: 500 Server Error: Internal Server Error for url: https://api.x.com/2/users/1588572463486713860/tweets?max_results=6&tweet.fields=created_at%2Cpublic_metrics%2Ctext
+[2025-11-18 13:28:55] Fetching tweets for user_id 1588572463486713860 (User 2)
+[2025-11-18 13:28:56] Error fetching tweets for user 2: 500 Server Error: Internal Server Error for url: https://api.x.com/2/users/1588572463486713860/tweets?max_results=6&tweet.fields=created_at%2Cpublic_metrics%2Ctext
+[2025-11-18 13:29:28] Fetching tweets for user_id 1588572463486713860 (User 2)
+[2025-11-18 13:29:29] Error fetching tweets for user 2: 500 Server Error: Internal Server Error for url: https://api.x.com/2/users/1588572463486713860/tweets?max_results=6&tweet.fields=created_at%2Cpublic_metrics%2Ctext
+[2025-11-18 13:30:15] Fetching tweets for user_id 1588572463486713860 (User 2)
+[2025-11-18 13:30:17] Error fetching tweets for user 2: 500 Server Error: Internal Server Error for url: https://api.x.com/2/users/1588572463486713860/tweets?max_results=6&tweet.fields=created_at%2Cpublic_metrics%2Ctext
+[2025-11-18 13:30:51] Fetching tweets for user_id 1588572463486713860 (User 2)
+[2025-11-18 13:30:52] Error fetching tweets for user 2: 500 Server Error: Internal Server Error for url: https://api.x.com/2/users/1588572463486713860/tweets?max_results=6&tweet.fields=created_at%2Cpublic_metrics%2Ctext
+[2025-11-18 13:31:41] Fetching tweets for user_id 1588572463486713860 (User 2)
+[2025-11-18 13:31:43] Error fetching tweets for user 2: 500 Server Error: Internal Server Error for url: https://api.x.com/2/users/1588572463486713860/tweets?max_results=6&tweet.fields=created_at%2Cpublic_metrics%2Ctext
+[2025-11-18 13:32:23] Fetching tweets for user_id 1588572463486713860 (User 2)
+[2025-11-18 13:32:24] Tweets <Response [500]>
+[2025-11-18 13:32:24] Error fetching tweets for user 2: 500 Server Error: Internal Server Error for url: https://api.x.com/2/users/1588572463486713860/tweets?max_results=6&tweet.fields=created_at%2Cpublic_metrics%2Ctext
+[2025-11-18 13:32:47] Fetching tweets for user_id 1588572463486713860 (User 2)
+[2025-11-18 13:32:48] Error fetching tweets for user 2: 500 Server Error: Internal Server Error for url: https://api.x.com/2/users/1588572463486713860/tweets?max_results=6&tweet.fields=created_at%2Cpublic_metrics%2Ctext
+[2025-11-18 13:33:12] Fetching tweets for user_id 1588572463486713860 (User 2)
+[2025-11-18 13:33:13] Error fetching tweets for user 2: 500 Server Error: Internal Server Error for url: https://api.x.com/2/users/1588572463486713860/tweets?max_results=6&tweet.fields=created_at%2Cpublic_metrics%2Ctext
+[2025-11-18 13:36:29] Fetching tweets for user_id 1588572463486713860 (User 2)
+[2025-11-18 13:36:30] Error fetching tweets for user 2: 500 Server Error: Internal Server Error for url: https://api.x.com/2/users/1588572463486713860/tweets?max_results=6&tweet.fields=created_at%2Cpublic_metrics%2Ctext
+[2025-11-18 13:47:18] Fetching tweets for user_id 1588572463486713860 (User 2)
+[2025-11-18 13:48:18] Fetching tweets for user_id 1588572463486713860 (User 2)
+[2025-11-18 13:50:24] Fetching tweets for user_id 1588572463486713860 (User 2)
+[2025-11-18 13:51:01] Error fetching tweets for user 2: 401 Client Error: Unauthorized for url: https://api.x.com/2/users/1588572463486713860/tweets?max_results=6&tweet.fields=created_at%2Cpublic_metrics%2Ctext
+[2025-11-18 13:56:23] Fetching tweets for user_id 1588572463486713860 (User 2)
+[2025-11-18 13:56:25] Tweets None
+[2025-11-18 13:56:25] Data [{'public_metrics': {'retweet_count': 0, 'reply_count': 0, 'like_count': 1, 'quote_count': 0, 'bookmark_count': 0, 'impression_count': 12}, 'edit_history_tweet_ids': ['1985915488288018736'], 'text': 'کیسا ہے یہ عجب سا سماں\nاجازت نہیں ورنہ دل تو چاہتا ہے ملنا\nگزر ہی جائے گا قاسم یہ بھاری لمحہ\nکبھی تو ہوگا تُو مجھ کو رونماں\nآئے گا، آ ہی جائے گا وہ بھی جہاں', 'id': '1985915488288018736', 'created_at': '2025-11-05T03:42:03.000Z'}, {'public_metrics': {'retweet_count': 0, 'reply_count': 0, 'like_count': 1, 'quote_count': 0, 'bookmark_count': 0, 'impression_count': 11}, 'edit_history_tweet_ids': ['1960791002639184255'], 'text': '"سنو! کھو دو گے بہتر بھی، بہترین کی تلاش میں', 'id': '1960791002639184255', 'created_at': '2025-08-27T19:46:19.000Z'}, {'public_metrics': {'retweet_count': 0, 'reply_count': 0, 'like_count': 0, 'quote_count': 0, 'bookmark_count': 0, 'impression_count': 12}, 'edit_history_tweet_ids': ['1957927116802007548'], 'text': 'کٹھن ہے رہنا تیری یادوں کے جہاں 💭💔\nقلم تو لکھتی ہے دردوں کی داستان ✍️😢\nپر ہے —— قاسم، زباں بے زباں 🤐', 'id': '1957927116802007548', 'created_at': '2025-08-19T22:06:15.000Z'}, {'public_metrics': {'retweet_count': 0, 'reply_count': 0, 'like_count': 0, 'quote_count': 0, 'bookmark_count': 0, 'impression_count': 13}, 'edit_history_tweet_ids': ['1957553217954541969'], 'text': 'کٹھن ہے رہنا تیری یادوں کے جہاں 💭💔\nقلم تو لکھتی ہے دردوں کی داستان ✍️😢\nپر ہے زباں بے زباں 🤐', 'id': '1957553217954541969', 'created_at': '2025-08-18T21:20:31.000Z'}, {'public_metrics': {'retweet_count': 0, 'reply_count': 0, 'like_count': 0, 'quote_count': 0, 'bookmark_count': 0, 'impression_count': 9}, 'edit_history_tweet_ids': ['1957547320721264843'], 'text': 'جتنے اچھے بنو گے 🙂\nاتنے ہی ٹکڑوں میں بکھیر دیے جاؤ گے 😢💔', 'id': '1957547320721264843', 'created_at': '2025-08-18T20:57:05.000Z'}, {'public_metrics': {'retweet_count': 0, 'reply_count': 0, 'like_count': 0, 'quote_count': 0, 'bookmark_count': 0, 'impression_count': 8}, 'edit_history_tweet_ids': ['1949917037024989628'], 'text': 'دل میں ہے درد 💔  آنکھوں میں آنسو 😢\nبھول چکا چہرہ تیرا، پھر بھی ہو کہیں باقی تم… 🌫️🖤\nکیسے بتاؤں، کیسے سمجھاؤں تجھ کو…\nالفاظ ہیں مجھ میں کم، مگر ہے درد زیادہ 💭💔😔', 'id': '1949917037024989628', 'created_at': '2025-07-28T19:37:03.000Z'}]
+[2025-11-18 13:56:25] Error fetching tweets for user 2: Invalid field name(s) for model UserTweetData: 'created_at', 'link_clicks', 'media_url', 'scheduled_time', 'thread_count'.
+[2025-11-18 13:56:47] Fetching tweets for user_id 1588572463486713860 (User 2)
+[2025-11-18 13:56:49] Error fetching tweets for user 2: 401 Client Error: Unauthorized for url: https://api.x.com/2/users/1588572463486713860/tweets?max_results=6&tweet.fields=created_at%2Cpublic_metrics%2Ctext
+[2025-11-19 07:00:11] Fetching tweets for user_id 1588572463486713860 (User 2)
+[2025-11-19 07:00:19] Error fetching tweets for user 2: 401 Client Error: Unauthorized for url: https://api.x.com/2/users/1588572463486713860/tweets?max_results=6&tweet.fields=created_at%2Cpublic_metrics%2Ctext
+[2025-11-19 11:44:55] Fetching tweets for user_id 1588572463486713860 (User 2)
+[2025-11-19 11:46:32] Fetching tweets for user_id 1588572463486713860 (User 2)
+[2025-11-19 11:46:33] Error fetching metrics for None: 400 Client Error: Bad Request for url: https://api.twitter.com/2/tweets/None?tweet.fields=public_metrics
+[2025-11-19 11:47:38] Fetching tweets for user_id 1588572463486713860 (User 2)
+[2025-11-19 11:47:38] Error fetching metrics for None: too many values to unpack (expected 2)
+[2025-11-19 11:49:34] Fetching tweets for user_id 1588572463486713860 (User 2)
+[2025-11-19 11:49:35] Error fetching metrics for None: 400 Client Error: Bad Request for url: https://api.twitter.com/2/tweets/None?tweet.fields=public_metrics
+[2025-11-19 11:50:19] Fetching tweets for user_id 1588572463486713860 (User 2)
+[2025-11-19 11:50:19] No data returned for tweet None
+[2025-11-19 11:50:20] Error fetching metrics for None: 400 Client Error: Bad Request for url: https://api.twitter.com/2/tweets/None?tweet.fields=public_metrics
+[2025-11-19 11:52:25] Fetching tweets for user_id 1588572463486713860 (User 2)
+[2025-11-19 11:52:25] No data returned for tweet None
+[2025-11-19 11:52:25] Error fetching metrics for None: HTTPSConnectionPool(host='api.twitter.com', port=443): Max retries exceeded with url: /2/tweets/None?tweet.fields=public_metrics (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1007)')))
+[2025-11-19 11:53:37] Fetching tweets for user_id 1588572463486713860 (User 2)
+[2025-11-19 11:53:37] No data returned for tweet None
+[2025-11-19 11:53:38] Error fetching metrics for None: 400 Client Error: Bad Request for url: https://api.twitter.com/2/tweets/None?tweet.fields=public_metrics
+[2025-11-19 11:54:25] Fetching tweets for user_id 1588572463486713860 (User 2)
+[2025-11-19 11:54:25] No data returned for tweet None
+[2025-11-19 11:54:26] Error fetching metrics for None: 400 Client Error: Bad Request for url: https://api.twitter.com/2/tweets/None?tweet.fields=public_metrics
+[2025-11-19 11:55:22] Fetching tweets for user_id 1588572463486713860 (User 2)
+[2025-11-19 11:55:22] No data returned for tweet None
+[2025-11-19 11:55:23] Error fetching metrics for None: 400 Client Error: Bad Request for url: https://api.twitter.com/2/tweets/None?tweet.fields=public_metrics
+[2025-11-19 11:57:40] Fetching tweets for user_id 1588572463486713860 (User 2)
+[2025-11-19 11:57:40] Total tweets for user 2: 84
+[2025-11-19 11:57:40] No data returned for tweet None
+[2025-11-19 11:57:41] Error fetching metrics for None: 400 Client Error: Bad Request for url: https://api.twitter.com/2/tweets/None?tweet.fields=public_metrics
+[2025-11-19 11:58:37] Fetching tweets for user_id 1588572463486713860 (User 2)
+[2025-11-19 11:58:37] Total tweets for user 2: 84
+[2025-11-19 11:58:37] No data returned for tweet None
+[2025-11-19 11:58:39] Error fetching metrics for None: 400 Client Error: Bad Request for url: https://api.twitter.com/2/tweets/None?tweet.fields=public_metrics
+[2025-11-19 11:59:16] Fetching tweets for user_id 1588572463486713860 (User 2)
+[2025-11-19 11:59:16] Total tweets for user 2: 84
+[2025-11-19 11:59:16] No data returned for tweet None
+[2025-11-19 11:59:17] Error fetching metrics for None: 400 Client Error: Bad Request for url: https://api.twitter.com/2/tweets/None?tweet.fields=public_metrics
+[2025-11-19 12:00:10] Fetching tweets for user_id 1588572463486713860 (User 2)
+[2025-11-19 12:00:10] Total tweets for user 2: 84
+[2025-11-19 12:00:10] No data returned for tweet 1990672328997679609
+[2025-11-19 12:00:10] Error fetching metrics for 1990672328997679609: HTTPSConnectionPool(host='api.twitter.com', port=443): Max retries exceeded with url: /2/tweets/1990672328997679609?tweet.fields=public_metrics (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1007)')))
+[2025-11-19 12:10:50] Processing tweets for user_id 1588572463486713860 (User 2)
+[2025-11-19 12:10:50] Tweet has no tweet_id, skipping
+[2025-11-19 12:10:50] Processing tweets for user_id 1588572463486713860 (User 2)
+[2025-11-19 12:10:51] Tweet has no tweet_id, skipping
+[2025-11-19 12:12:42] Processing tweets for user_id 1588572463486713860 (User 2)
+[2025-11-19 12:12:42] No tweets without analytics for user 2
+[2025-11-19 12:13:23] Processing tweets for user_id 1588572463486713860 (User 2)
+[2025-11-19 12:13:23] No tweets without analytics for user 2
+[2025-11-19 12:21:02] Processing tweets for user_id 1588572463486713860 (User 2)
+[2025-11-19 12:21:02] Total tweets1588572463486713860 (User 284)
+[2025-11-19 12:21:02] No tweets without analytics for user 2
+[2025-11-19 12:22:13] Processing tweets for user_id 1588572463486713860 (User 2)
+[2025-11-19 12:22:13] Total tweets1588572463486713860 User 2 tweets 84
+[2025-11-19 12:22:13] No tweets without analytics for user 2
+[2025-11-19 12:23:49] Processing tweets for user_id 1588572463486713860 (User 2)
+[2025-11-19 12:23:49] Total tweets1588572463486713860 User 2 tweets 84
+[2025-11-19 12:23:49] Total tweets1588572463486713860 User 2 tweets <QuerySet [<TwitterPost: TwitterPost scheduled at 2025-06-01 00:00:00+00:00>, <TwitterPost: TwitterPost scheduled at 2025-06-05 00:00:00+00:00>, <TwitterPost: TwitterPost scheduled at 2025-06-09 00:00:00+00:00>, <TwitterPost: TwitterPost scheduled at 2025-06-01 00:00:00+00:00>, <TwitterPost: TwitterPost scheduled at 2025-06-05 00:00:00+00:00>, <TwitterPost: TwitterPost scheduled at 2025-06-09 00:00:00+00:00>, <TwitterPost: TwitterPost scheduled at 2025-06-01 00:00:00+00:00>, <TwitterPost: TwitterPost scheduled at 2025-06-05 00:00:00+00:00>, <TwitterPost: TwitterPost scheduled at 2025-06-09 00:00:00+00:00>, <TwitterPost: TwitterPost scheduled at 2025-06-01 00:00:00+00:00>, <TwitterPost: TwitterPost scheduled at 2025-06-05 00:00:00+00:00>, <TwitterPost: TwitterPost scheduled at 2025-06-09 00:00:00+00:00>, <TwitterPost: TwitterPost scheduled at 2025-11-18 06:43:50+00:00>, <TwitterPost: TwitterPost scheduled at 2025-06-01 00:00:00+00:00>, <TwitterPost: TwitterPost scheduled at 2025-06-05 00:00:00+00:00>, <TwitterPost: TwitterPost scheduled at 2025-06-09 00:00:00+00:00>, <TwitterPost: TwitterPost scheduled at 2025-06-01 00:00:00+00:00>, <TwitterPost: TwitterPost scheduled at 2025-06-05 00:00:00+00:00>, <TwitterPost: TwitterPost scheduled at 2025-06-09 00:00:00+00:00>, <TwitterPost: TwitterPost scheduled at 2025-06-01 00:00:00+00:00>, '...(remaining elements truncated)...']>
+[2025-11-19 12:25:11] Processing tweets for user_id 1588572463486713860 (User 2)
+[2025-11-19 12:25:11] Total tweets1588572463486713860 User 2 tweets 84
+[2025-11-19 12:26:02] Processing tweets for user_id 1588572463486713860 (User 2)
+[2025-11-19 12:26:02] Total tweets1588572463486713860 User 2 tweets 84
+[2025-11-19 12:26:27] Processing tweets for user_id 1588572463486713860 (User 2)
+[2025-11-19 12:26:27] Total tweets1588572463486713860 User 2 tweets 84
+[2025-11-19 12:26:36] Processing tweets for user_id 1588572463486713860 (User 2)
+[2025-11-19 12:26:36] Total tweets1588572463486713860 User 2 tweets 84
+[2025-11-19 12:29:37] Processing tweets for user_id 1588572463486713860 (User 2)
+[2025-11-19 12:29:37] Total tweets1588572463486713860 User 2 tweets 84
+[2025-11-19 12:30:57] Processing tweets for user_id 1588572463486713860 (User 2)
+[2025-11-19 12:30:57] Total tweets1588572463486713860 User 2 tweets 84
+[2025-11-19 12:31:47] Processing tweets for user_id 1588572463486713860 (User 2)
+[2025-11-19 12:31:47] Total tweets1588572463486713860 User 2 tweets 84
+[2025-11-19 12:32:52] Processing tweets for user_id 1588572463486713860 (User 2)
+[2025-11-19 12:32:52] Total tweets1588572463486713860 User 2 tweets 84
+[2025-11-19 12:36:28] Processing tweets for user_id 1588572463486713860 (User 2)
+[2025-11-19 12:36:28] Total tweets1588572463486713860 User 2 tweets 84
+[2025-11-19 12:36:29] No data returned for tweet 1990672278355652852
+[2025-11-19 12:37:49] Processing tweets for user_id 1588572463486713860 (User 2)
+[2025-11-19 12:37:49] Total tweets1588572463486713860 User 2 tweets 84
+[2025-11-19 12:37:50] No data returned for tweet 1990672278355652852
+[2025-11-19 12:40:11] Processing tweets for user_id 1588572463486713860 (User 2)
+[2025-11-19 12:40:11] Total tweets1588572463486713860 User 2 tweets 84
+[2025-11-19 12:43:41] Processing tweets for user_id 1588572463486713860 (User 2)
+[2025-11-19 12:43:41] Total tweets1588572463486713860 User 2 tweets 84
+[2025-11-19 12:43:45] Processing tweets for user_id 1588572463486713860 (User 2)
+[2025-11-19 12:43:45] Total tweets1588572463486713860 User 2 tweets 84
+[2025-11-19 12:43:47] Processing tweets for user_id 1588572463486713860 (User 2)
+[2025-11-19 12:43:47] Total tweets1588572463486713860 User 2 tweets 84
+[2025-11-19 12:44:45] Processing tweets for user_id 1588572463486713860 (User 2)
+[2025-11-19 12:44:45] Total tweets1588572463486713860 User 2 tweets 84
+[2025-11-19 12:44:45] Total tweets1588572463486713860 User 2 tweets 1960791002639184255
+[2025-11-19 12:44:47] Fetched metrics for tweet 1960791002639184255: {'retweet_count': 0, 'reply_count': 0, 'like_count': 1, 'quote_count': 0, 'bookmark_count': 0, 'impression_count': 11}
+[2025-11-19 12:44:47] Updated analytics for tweet 1960791002639184255
+[2025-11-19 12:47:02] Processing tweets for user_id 1588572463486713860 (User 2)
+[2025-11-19 12:47:02] Total tweets1588572463486713860 User 2 tweets 84
+[2025-11-19 12:47:02] Total tweets1588572463486713860 User 2 tweets 1990441630965371126
+[2025-11-19 12:47:04] Fetched metrics for tweet 1990441630965371126: {'retweet_count': 0, 'reply_count': 0, 'like_count': 0, 'quote_count': 0, 'bookmark_count': 0, 'impression_count': 9}
+[2025-11-19 12:47:04] Updated analytics for tweet 1990441630965371126
+[2025-11-19 12:48:52] Processing tweets for user_id 1588572463486713860 (User 2)
+[2025-11-19 12:48:52] Total tweets1588572463486713860 User 2 tweets 84
+[2025-11-19 12:48:52] Total tweets1588572463486713860 User 2 tweets 1989332121052225867
+[2025-11-19 12:48:53] Fetched metrics for tweet 1989332121052225867: {'retweet_count': 0, 'reply_count': 0, 'like_count': 0, 'quote_count': 0, 'bookmark_count': 0, 'impression_count': 11}
+[2025-11-19 12:48:53] Updated analytics for tweet 1989332121052225867
+[2025-11-19 12:50:34] Processing tweets for user_id 1588572463486713860 (User 2)
+[2025-11-19 12:50:34] Total tweets1588572463486713860 User 2 tweets 84
+[2025-11-19 12:50:35] Total tweets1588572463486713860 User 2 tweets 1960791002639184255
+[2025-11-19 12:50:36] Fetched metrics for tweet 1960791002639184255: {'retweet_count': 0, 'reply_count': 0, 'like_count': 1, 'quote_count': 0, 'bookmark_count': 0, 'impression_count': 11}
+[2025-11-19 12:50:36] Updated analytics for tweet 1960791002639184255
+[2025-11-19 12:50:42] Processing tweets for user_id 1588572463486713860 (User 2)
+[2025-11-19 12:50:42] Total tweets1588572463486713860 User 2 tweets 84
+[2025-11-19 12:50:42] Total tweets1588572463486713860 User 2 tweets 1960791002639184255
+[2025-11-19 12:50:44] Fetched metrics for tweet 1960791002639184255: {'retweet_count': 0, 'reply_count': 0, 'like_count': 1, 'quote_count': 0, 'bookmark_count': 0, 'impression_count': 11}
+[2025-11-19 12:50:44] Updated analytics for tweet 1960791002639184255
+[2025-11-19 12:50:45] Processing tweets for user_id 1588572463486713860 (User 2)
+[2025-11-19 12:50:45] Total tweets1588572463486713860 User 2 tweets 84
+[2025-11-19 12:50:45] Total tweets1588572463486713860 User 2 tweets 1960791002639184255
+[2025-11-19 12:50:47] Fetched metrics for tweet 1960791002639184255: {'retweet_count': 0, 'reply_count': 0, 'like_count': 1, 'quote_count': 0, 'bookmark_count': 0, 'impression_count': 11}
+[2025-11-19 12:50:47] Updated analytics for tweet 1960791002639184255
+[2025-11-19 12:50:50] Processing tweets for user_id 1588572463486713860 (User 2)
+[2025-11-19 12:50:50] Total tweets1588572463486713860 User 2 tweets 84
+[2025-11-19 12:50:50] Total tweets1588572463486713860 User 2 tweets 1989332121052225867
+[2025-11-19 12:50:51] Fetched metrics for tweet 1989332121052225867: {'retweet_count': 0, 'reply_count': 0, 'like_count': 0, 'quote_count': 0, 'bookmark_count': 0, 'impression_count': 11}
+[2025-11-19 12:50:51] Updated analytics for tweet 1989332121052225867
+[2025-11-19 12:54:00] BEARER_TOKEN VHdJMkx3QmRKNVVGSjJXT0JoWnd1Z01lSVhTTUdDWVRFMS1GMHhSSTNzNkVwOjE3NjM0NTkyMDYzMTQ6MToxOmF0OjE
+[2025-11-19 12:54:00] Processing tweets for user_id 1588572463486713860 (User 2)
+[2025-11-19 12:54:00] Total tweets1588572463486713860 User 2 tweets 84
+[2025-11-19 12:54:00] Total tweets1588572463486713860 User 2 tweets 1960791002639184255
+[2025-11-19 12:54:02] Error fetching metrics for tweet 1960791002639184255: 401 Client Error: Unauthorized for url: https://api.twitter.com/2/tweets/1960791002639184255?tweet.fields=public_metrics
+[2025-11-19 13:05:23] Processing tweets for user_id 1588572463486713860 (User 2)
+[2025-11-19 13:05:23] Total tweets1588572463486713860 User 2 tweets 84
+[2025-11-19 13:05:23] Total tweets1588572463486713860 User 2 tweets 1960791002639184255
+[2025-11-19 13:05:24] Fetched metrics for tweet 1960791002639184255: {'retweet_count': 0, 'reply_count': 0, 'like_count': 1, 'quote_count': 0, 'bookmark_count': 0, 'impression_count': 11}
+[2025-11-19 13:05:24] Updated analytics for tweet 1960791002639184255

@@ -1,0 +1,100 @@
+image: python:3.10
+
+options:
+  size: 2x
+
+pipelines:
+  branches:
+    development:
+      - step:
+          name: Deploy OmniAI Backend to EC2
+          caches:
+            - pip
+          script:
+            - echo "Starting backend deployment to EC2..."
+
+            # ------------------------
+            # SSH into EC2 & Deploy
+            # ------------------------
+            - pipe: atlassian/ssh-run:0.2.6
+              variables:
+                SSH_USER: 'ubuntu'
+                SERVER: $EC2_HOST
+                COMMAND: |
+                  set -e
+                  echo "Connected to EC2"
+
+                  cd /home/ubuntu/backend/flagstaff-social
+
+                  echo "Pulling latest code from development..."
+                  git fetch origin development
+                  git reset --hard origin/development
+                  git clean -fd
+
+                  echo "Removing old virtual environment (if exists)..."
+                  rm -rf venv
+
+                  echo "Creating .env file from Bitbucket variables..."
+                  cat > .env <<EOF
+                  SECRET_KEY="${SECRET_KEY}"
+                  DEBUG="${DEBUG}"
+                  DATABASE_URL="${DATABASE_URL}"
+                  GOOGLE_CLIENT_ID="${GOOGLE_CLIENT_ID}"
+                  GOOGLE_CLIENT_SECRET="${GOOGLE_CLIENT_SECRET}"
+                  CALLBACK_URL="${CALLBACK_URL}"
+                  STRIPE_TEST_SECRET_KEY="${STRIPE_TEST_SECRET_KEY}"
+                  STRIPE_SUCCESS_URL="${STRIPE_SUCCESS_URL}"
+                  STRIPE_WEBHOOK_SECRET="${STRIPE_WEBHOOK_SECRET}"
+                  TWITTER_CLIENT_ID="${TWITTER_CLIENT_ID}"
+                  TWITTER_CLIENT_SECRET="${TWITTER_CLIENT_SECRET}"
+                  TWITTER_REDIRECT_URI="${TWITTER_REDIRECT_URI}"
+                  TWITTER_TOKEN_URL="${TWITTER_TOKEN_URL}"
+                  TWITTER_GET_USER_URL="${TWITTER_GET_USER_URL}"
+                  GOOGLE_CALLBACK_URL="${GOOGLE_CALLBACK_URL}"
+                  FRONTEND_URL="${FRONTEND_URL}"
+                  EMAIL_HOST_USER="${EMAIL_HOST_USER}"
+                  EMAIL_HOST_PASSWORD="${EMAIL_HOST_PASSWORD}"
+                  FRONTEND_URL_INVITE="${FRONTEND_URL_INVITE}"
+                  TWITTER_CONSUMER_KEY="${TWITTER_CONSUMER_KEY}"
+                  TWITTER_CONSUMER_SECRET="${TWITTER_CONSUMER_SECRET}"
+                  OPENAI_API_KEY="${OPENAI_API_KEY}"
+                  OPENAI_REASONING_MODEL="${OPENAI_REASONING_MODEL}"
+                  AWS_ACCESS_KEY_ID="${AWS_ACCESS_KEY_ID}"
+                  AWS_SECRET_ACCESS_KEY="${AWS_SECRET_ACCESS_KEY}"
+                  AWS_STORAGE_BUCKET_NAME="${AWS_STORAGE_BUCKET_NAME}"
+                  AWS_S3_REGION_NAME="${AWS_S3_REGION_NAME}"
+                  AWS_S3_CUSTOM_DOMAIN="${AWS_S3_CUSTOM_DOMAIN}"
+                  EOF
+
+                  echo ".env file created successfully!"
+
+                  echo "Creating new virtual environment..."
+                  /usr/bin/python3 -m venv venv
+                  source venv/bin/activate
+
+                  echo "Upgrading pip & installing dependencies..."
+                  pip install --upgrade pip
+                  pip install pipenv
+
+                  echo "Installing dependencies via Pipenv..."
+                  pipenv install --deploy --ignore-pipfile
+
+                  echo "Installing Gunicorn (required for service)..."
+                  pip install gunicorn
+
+                  echo "Running collectstatic..."
+                  pipenv run python manage.py collectstatic --noinput || echo "Skipping collectstatic (STATIC_ROOT not set)."
+
+                  echo "Migrating Database..."
+                  pipenv run python manage.py migrate --noinput
+
+                  echo "Restarting omniAi.service..."
+                  sudo systemctl daemon-reload
+                  sudo systemctl restart omniAi.service
+
+                  echo "Checking service status..."
+                  sudo systemctl status omniAi.service --no-pager || true
+
+                  echo "Deployment completed successfully!"
+
+            - echo "Deployment pipeline finished successfully!"
